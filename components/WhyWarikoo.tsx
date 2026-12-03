@@ -38,17 +38,17 @@ export default function WhyWarikoo() {
           </p>
           <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
             <div className="min-w-0">
-            <h2
-              id="why-heading" data-reveal-part="heading"
-              className="section-heading max-w-[18ch]"
-            >
-              Senior project expertise. Built around what you need.
-            </h2>
-            <p data-reveal-part="copy" className="mt-7 max-w-[42rem] text-base leading-[1.75] text-muted sm:mt-9 sm:text-lg">
-              WProjects combines an independent perspective with practical
-              planning, reporting and documentation support, shaped around your
-              project requirements.
-            </p>
+              <h2
+                id="why-heading" data-reveal-part="heading"
+                className="section-heading max-w-[18ch]"
+              >
+                Senior project expertise. Built around what you need.
+              </h2>
+              <p data-reveal-part="copy" className="mt-7 max-w-[42rem] text-base leading-[1.75] text-muted sm:mt-9 sm:text-lg">
+                WProjects combines an independent perspective with practical
+                planning, reporting and documentation support, shaped around your
+                project requirements.
+              </p>
             </div>
             <div className="relative aspect-[3/2] min-w-0 overflow-hidden">
               <Image

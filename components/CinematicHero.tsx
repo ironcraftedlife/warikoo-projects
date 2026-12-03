@@ -12,7 +12,20 @@ export default function CinematicHero({ id, eyebrow, title, children, home = fal
 }) {
   return (
     <section data-cinematic-hero aria-labelledby={id} className={styles.hero}>
-      <DemoVideo background poster={home ? getImageProps({ src: "/images/final/Image 01 - Homepage Hero.png", alt: "", width: 960, height: 536, quality: 75 }).props.src : undefined} />
+      <DemoVideo
+        background
+        poster={
+          home
+            ? getImageProps({
+                src: "/images/final/Image 01 - Homepage Hero.png",
+                alt: "",
+                width: 960,
+                height: 536,
+                quality: 75,
+              }).props.src
+            : undefined
+        }
+      />
       <div aria-hidden="true" className={styles.shade} />
       <div className={`site-container ${styles.content}`}>
         <p className="section-label mb-7 sm:mb-9">

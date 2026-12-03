@@ -2,7 +2,13 @@
 
 import { useEffect, useRef, useState } from "react";
 
-export default function DemoVideo({ background = false, poster = "/videos/wprojects-final-poster.jpg" }: { background?: boolean; poster?: string }) {
+export default function DemoVideo({
+  background = false,
+  poster = "/videos/wprojects-final-poster.jpg",
+}: {
+  background?: boolean;
+  poster?: string;
+}) {
   const video = useRef<HTMLVideoElement>(null);
   const reconcile = useRef<() => void>(() => {});
   const userPaused = useRef(false);
