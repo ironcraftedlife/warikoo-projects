@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 
-export default function DemoVideo({ background = false }: { background?: boolean }) {
+export default function DemoVideo({ background = false, poster = "/videos/wprojects-final-poster.jpg" }: { background?: boolean; poster?: string }) {
   const video = useRef<HTMLVideoElement>(null);
   const reconcile = useRef<() => void>(() => {});
   const userPaused = useRef(false);
@@ -54,7 +54,7 @@ export default function DemoVideo({ background = false }: { background?: boolean
           loop
           playsInline
           preload="none"
-          poster="/videos/wprojects-final-poster.jpg"
+          poster={poster}
           aria-label="WProjects brand video featuring project and engineering environments."
           onPlay={() => setPlaying(true)}
           onPause={() => setPlaying(false)}

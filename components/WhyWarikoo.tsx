@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 const principles = [
   {
     number: "01",
@@ -29,12 +31,13 @@ export default function WhyWarikoo() {
   return (
     <section aria-labelledby="why-heading" className="bg-surface">
       <div className="site-container section-spacing pt-[clamp(2.5rem,4vw,4rem)]">
-        <div data-reveal="intro" className="grid gap-7 border-t border-border pt-5 lg:grid-cols-12">
-          <p data-reveal-part="label" className="section-label lg:col-span-4">
+        <div data-reveal="intro" className="border-t border-border pt-5">
+          <p data-reveal-part="label" className="section-label mb-8 sm:mb-10">
             <span aria-hidden="true" className="section-label-rule" />
             WHY WPROJECTS
           </p>
-          <div className="lg:col-span-8">
+          <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
+            <div className="min-w-0">
             <h2
               id="why-heading" data-reveal-part="heading"
               className="section-heading max-w-[18ch]"
@@ -46,6 +49,17 @@ export default function WhyWarikoo() {
               planning, reporting and documentation support, shaped around your
               project requirements.
             </p>
+            </div>
+            <div className="relative aspect-[3/2] min-w-0 overflow-hidden">
+              <Image
+                src="/images/final/Image 09 - Industrial Infrastructure.png"
+                alt="Industrial pipework and elevated steel walkways with workers in high-visibility clothing."
+                fill
+                sizes="(min-width: 1280px) 600px, (min-width: 1024px) 50vw, 100vw"
+                loading="lazy"
+                className="object-cover object-center"
+              />
+            </div>
           </div>
         </div>
 

@@ -2,7 +2,6 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Positioning from "@/components/Positioning";
 import Services from "@/components/Services";
-import IndustrialPhoto from "@/components/IndustrialPhoto";
 import WhyWarikoo from "@/components/WhyWarikoo";
 import HowWeWork from "@/components/HowWeWork";
 import ExperienceCredentials from "@/components/ExperienceCredentials";
@@ -20,7 +19,6 @@ export default function Home() {
         <Hero contactHref={contactHref} />
         <Positioning />
         <Services />
-        <IndustrialPhoto />
         <WhyWarikoo />
         <HowWeWork />
         <ExperienceCredentials />

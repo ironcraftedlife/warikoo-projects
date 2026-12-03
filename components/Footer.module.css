@@ -22,13 +22,13 @@
    fields avoid a flat bright disc and leave the original artwork untouched. */
 .logo::before {
   position: absolute;
-  inset: -3rem -6rem -3rem -5rem;
+  inset: -4rem -10rem -4rem -7rem;
   z-index: -1;
   content: "";
   pointer-events: none;
   background:
-    radial-gradient(ellipse 48% 48% at 48% 48%, rgb(244 243 239 / 96%), rgb(226 231 232 / 83%) 35%, rgb(190 204 214 / 40%) 65%, transparent 100%),
-    radial-gradient(ellipse 38% 36% at 60% 60%, rgb(198 211 220 / 30%), transparent 100%);
+    radial-gradient(ellipse 50% 50% at 50% 50%, rgb(244 243 239 / 98%), rgb(226 231 232 / 80%) 20%, rgb(203 215 221 / 55%) 40%, rgb(190 204 214 / 20%) 65%, rgb(190 204 214 / 5%) 85%, transparent 100%),
+    radial-gradient(ellipse 38% 36% at 60% 60%, rgb(198 211 220 / 18%), transparent 100%);
 }
 
 .description, .label { color: #b9c4cd; }
